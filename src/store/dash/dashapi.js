@@ -1,8 +1,8 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
-const ApiKey = "8072f64f59d377876e98d11cb10169cb";
-const anotherApikey = "978SQR44FXRG38EUUDURHGYXZ";
+const ApiKey = "";
+const anotherApikey = "";
 const baseUrl = `https://api.openweathermap.org/data/2.5/weather?appid=${ApiKey}&units=metric`;
 const airPollutionUrl = `https://api.openweathermap.org/data/2.5/air_pollution?appid=${ApiKey}`;
 const forecastUrl = `https://api.openweathermap.org/data/2.5/forecast?appid=${ApiKey}&units=metric`;
