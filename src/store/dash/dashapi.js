@@ -1,8 +1,11 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
 
+// set your own api key from openweathermap
 const ApiKey = "";
+// set your own api key from weather visualcrossing
 const anotherApikey = "";
+
 const baseUrl = `https://api.openweathermap.org/data/2.5/weather?appid=${ApiKey}&units=metric`;
 const airPollutionUrl = `https://api.openweathermap.org/data/2.5/air_pollution?appid=${ApiKey}`;
 const forecastUrl = `https://api.openweathermap.org/data/2.5/forecast?appid=${ApiKey}&units=metric`;
