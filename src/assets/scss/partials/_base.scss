@@ -1,0 +1,31 @@
+@use "_variables.scss";
+@use "_breakpoints.scss";
+
+*,::after,::before,::backdrop,::file-selector-button {
+  border-color: var(--color-gray-200, currentColor);
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  &-track {
+    background-color: var(--black);
+  }
+  &-thumb {
+    background-color: darken(#CDCDCD, 15%);
+  }
+}
+
+*{
+  scrollbar-width: thin;
+  scrollbar-color: #bdc3c7 var(--black);
+}
+
+html, body{
+  height: 100%;
+}
+
+#app{
+  position: relative;
+  height: 100%;
+}
+
